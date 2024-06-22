@@ -5,7 +5,6 @@ uploads/*
 temp/*
 /.idea
 */.idea
-/.vscode
 */.vscode
 /.history
 /config/env/*.env
@@ -19,3 +18,5 @@ temp/*
 *nodemon.json
 *.bak
 */.bak
+config.bat
+node_modules
